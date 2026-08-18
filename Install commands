@@ -1,1 +1,2 @@
 python -m pip install uflash --trusted-host pypi.org --trusted-host files.pythonhosted.org
+git clone https://github.com/mjtroniks/Microbit.git
